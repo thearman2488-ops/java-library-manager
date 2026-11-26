@@ -1,0 +1,3 @@
+*.class
+books.tsv
+books-*.tmp
